@@ -1,0 +1,30 @@
+# バイナリ
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# テスト関連
+*.test
+*.out
+coverage.html
+.coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ログ
+*.log
+
+# 環境設定
+.env
+.env.local
